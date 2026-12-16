@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-dataform
-  version: "0.11.7"
+  version: "0.11.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_dataform-${{ version }}.tar.gz
-  sha256: cde98225320363db3b6fe8f5a947baa176e93ca8298f5c865b9bc08d592bfba7
+  sha256: dd3e66e4a4ec5fbff1fa14f57318c10b1fb3a084495e14418d0e7f6dedbbf9d3
 
 build:
   number: 0
